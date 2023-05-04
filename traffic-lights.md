@@ -191,4 +191,55 @@ void changeLights() {
   digitalWrite(yellow2, LOW);
   digitalWrite(red2, HIGH);
   delay(5000);
-}`https://mail.google.com/mail/u/0?ui=2&ik=59dd6e330c&attid=0.2&permmsgid=msg-f:1764442702408470582&th=187c8f4a17965036&view=fimg&fur=ip&sz=s0-l75-ft&attbid=ANGjdJ-8iyf6ORF4d-XVXJT-eXdwiwY8HJ09BYa31wzm-ltyPAr0rxmA4Vo524ze8TjrJSRuS4JfXWzdLNgiqujpAnZ01unPJx4i8J4sBI3EHAiMqQU7lsrLx3MT7Mg&disp=emb&realattid=187c8f45259ff99202e1`
+}
+
+`
+![IMG_6854](https://user-images.githubusercontent.com/131700307/236280757-ac5dd79e-9f4d-4146-9609-cceba3b2afb6.jpg)
+`
+// light one
+int red1 = 10;
+int yellow1 = 9;
+int green1 = 8;
+int red2 = 13;
+int yellow2 = 12;
+int green2 = 11;
+
+void setup() {
+  pinMode(red1, OUTPUT);
+  pinMode(yellow1, OUTPUT);
+  pinMode(green1, OUTPUT);
+  pinMode(red2, OUTPUT);
+  pinMode(yellow2, OUTPUT);
+  pinMode(green2, OUTPUT);
+}
+
+void loop() {
+  changeLights();
+  delay(1500);
+}
+
+void changeLights() {
+  digitalWrite(green1, LOW);
+  digitalWrite(yellow1, HIGH);
+  digitalWrite(yellow2, HIGH);
+  digitalWrite(yellow1, LOW);
+  digitalWrite(red1, HIGH);
+  digitalWrite(yellow2, LOW);
+  digitalWrite(red2, LOW);
+  digitalWrite(green2, HIGH);
+  delay(500);
+
+
+  digitalWrite(yellow1, HIGH);
+  digitalWrite(yellow2, HIGH);
+  digitalWrite(green2, LOW);
+  delay(300);
+
+
+  digitalWrite(green1, HIGH);
+  digitalWrite(yellow1, LOW);
+  digitalWrite(red1, LOW);
+  digitalWrite(yellow2, LOW);
+  digitalWrite(red2, HIGH);
+  delay(500);
+}
