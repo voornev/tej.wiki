@@ -192,10 +192,13 @@ void changeLights() {
   digitalWrite(red2, HIGH);
   delay(5000);
 }
+````
 
-`
 ![IMG_6854](https://user-images.githubusercontent.com/131700307/236280757-ac5dd79e-9f4d-4146-9609-cceba3b2afb6.jpg)
-`
+
+````
+
+
 // light one
 int red1 = 10;
 int yellow1 = 9;
