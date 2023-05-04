@@ -145,3 +145,50 @@ void setup() {
 ``
 
 
+// light one
+int red1 = 10;
+int yellow1 = 9;
+int green1 = 8;
+int red2 = 13;
+int yellow2 = 12;
+int green2 = 11;
+
+void setup() {
+  pinMode(red1, OUTPUT);
+  pinMode(yellow1, OUTPUT);
+  pinMode(green1, OUTPUT);    
+  pinMode(red2, OUTPUT);
+  pinMode(yellow2, OUTPUT);
+  pinMode(green2, OUTPUT);
+}
+
+void loop() {
+  changeLights();
+  delay(15000);
+}
+
+void changeLights() {
+  digitalWrite(green1, LOW);
+  digitalWrite(yellow1, HIGH);
+  digitalWrite(yellow2, HIGH);
+  digitalWrite(yellow1, LOW);
+  digitalWrite(red1, HIGH);
+  digitalWrite(yellow2, LOW);
+  digitalWrite(red2, LOW);
+  digitalWrite(green2, HIGH);
+  delay(5000);
+
+
+  digitalWrite(yellow1, HIGH);
+  digitalWrite(yellow2, HIGH);
+  digitalWrite(green2, LOW);
+  delay(3000);
+
+
+  digitalWrite(green1, HIGH);
+  digitalWrite(yellow1, LOW);
+  digitalWrite(red1, LOW);
+  digitalWrite(yellow2, LOW);
+  digitalWrite(red2, HIGH);
+  delay(5000);
+}
